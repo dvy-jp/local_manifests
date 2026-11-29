@@ -59,7 +59,7 @@
     <project path="kernel/motorola/sm7550-modules"
              name="android_kernel_motorola_sm7550-modules_a17"
              remote="dvy-jp"
-             revision="252f384314a467f70810a2aee2337ec27da55c1f" />
+             revision="a78e114cfae9b4d6dbf83ed94d44523b08d57def" />
 
     <project path="kernel/motorola/sm7550-devicetrees"
              name="android_kernel_motorola_sm7550-devicetrees"
