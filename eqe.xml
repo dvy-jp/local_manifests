@@ -14,7 +14,7 @@
     <project path="device/motorola/eqe"
              name="android_device_motorola_eqe"
              remote="dvy-jp"
-             revision="8260a104e5d7df5f101ab4da816fa80ee9a124ba" />
+             revision="8715e408ef71603f1008119a007da970786cd2d3" />
 
     <!--
       Qualcomm sm8550 vendor sepolicy for eqe: LineageOS 3246964e plus the
