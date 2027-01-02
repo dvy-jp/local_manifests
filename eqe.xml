@@ -54,7 +54,7 @@
     <project path="kernel/motorola/sm7550"
              name="android_kernel_motorola_sm7550_a17"
              remote="dvy-jp"
-             revision="4403e4ba69e795d417ec3a36507d6e09a4f8cf54" />
+             revision="3aaa23c02efa2cee44d49ea96deebb2e3318b38f" />
 
     <project path="kernel/motorola/sm7550-modules"
              name="android_kernel_motorola_sm7550-modules_a17"
